@@ -1,8 +1,9 @@
 # AntriCas — EV Taxi SPKLU Queue PWA
 
+**English** · [Bahasa Indonesia](./README.id.md)
+
 A mobile-first Progressive Web App (PWA) for managing electric taxi (EV) charging queues at SPKLU stations — designed for low-signal field operations with an *Indigo Steel* interface and zero-backend QR handoff.
 
-- **Live App:** [antrian-greensm.vercel.app](https://antrian-greensm.vercel.app)
 - **Case Study:** [nadir.my.id](https://nadir.my.id)
 - **Author:** [Nadir Nahdi (@5leepy)](https://github.com/5leepy)
 
