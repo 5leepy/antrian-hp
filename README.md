@@ -1,53 +1,27 @@
-# 🚕 AntriCas
+# AntriCas — EV Taxi SPKLU Queue PWA
 
-Aplikasi web modern berbasis *mobile-first* (PWA) untuk manajemen antrian pengisian daya taksi listrik (EV) di SPKLU. Dirancang khusus untuk efisiensi operator lapangan dengan antarmuka sehalus aplikasi *native* dan estetika *Indigo Steel*.
+A mobile-first Progressive Web App (PWA) for managing electric taxi (EV) charging queues at SPKLU stations — designed for low-signal field operations with an *Indigo Steel* interface and zero-backend QR handoff.
 
-## ✨ Fitur Unggulan
+- **Live App:** [antrian-greensm.vercel.app](https://antrian-greensm.vercel.app)
+- **Case Study:** [nadir.my.id](https://nadir.my.id)
+- **Author:** [Nadir Nahdi (@5leepy)](https://github.com/5leepy)
 
-- ⚡ **Indigo Master Call**: Tombol panggil utama yang mencolok di tengah alur kerja untuk memanggil taksi berikutnya secara instan.
-- 🏗️ **Smart Dispatch Dashboard**: Visualisasi 12 Nozzle (6 Dispenser) dengan indikator LED status (Charging, Ready, Maintenance).
-- 🔄 **Advanced Undo System**: Perlindungan 7 detik untuk membatalkan aksi yang tidak sengaja (Selesai/Batal/Panggil).
-- 📲 **Seamless QR Handoff**: Pindahkan seluruh data antrian ke HP rekan operator pengganti hanya dalam hitungan detik tanpa server awan.
-- 🌓 **Hybrid Theme Control**: Deteksi otomatis tema gelap/terang perangkat dengan opsi kendali manual.
-- ⏩ **Manajemen Cerdas**: Fitur *Skip* urutan, *Edit* nomor lambung, dan identifikasi taksi tak dikenal ("---").
-- 🔊 **Notifikasi Audio & Haptic**: Konfirmasi taktil dan suara beep sintesis untuk setiap aksi penting.
-- 🗄️ **Offline-First & Persisten**: Data tersimpan aman di *Local Storage* agar tidak hilang saat browser ditutup.
+## Key Ideas
 
-## 🛠️ Tech Stack
+- **Indigo Master Call:** Prominent primary dispatch button for instant next-taxi callouts.
+- **Smart Dispatch Dashboard:** Real-time visualization of 12 Nozzles (6 Dispensers) with LED status indicators (`Charging`, `Ready`, `Maintenance`).
+- **7-Second Undo Safety Net:** Prevents accidental completions, cancellations, or callouts during high-tempo shifts.
+- **Zero-Server QR Handoff:** Compresses and transfers the entire active queue state (`lz-string` + QR code/scanner) to the incoming shift operator's phone in seconds — works reliably even on weak cellular connections.
 
-- **Framework**: Next.js 15+ (App Router)
-- **Library UI**: React 19
-- **Styling**: Tailwind CSS 4
-- **Icons**: Lucide Icons
-- **Compression**: LZ-String (untuk payload QR yang sangat ringan)
+## Stack
 
-## 🗺️ Rencana Pengembangan (Roadmap)
+- Next.js (App Router) + React + TypeScript
+- Tailwind CSS + `lucide-react` + `date-fns`
+- `lz-string` + `qrcode.react` + `@yudiel/react-qr-scanner`
 
-Berdasarkan kesepakatan dan rencana operasional, berikut adalah optimisasi yang akan datang:
+## Local Development
 
-1. 📳 **Differentiated Haptics**: Variasi pola getaran yang lebih spesifik untuk Input (Short), Sukses (Double), dan Panggil (Long).
-2. 🚨 **Dashboard LED Indicators**: Indikator visual titik status yang lebih statis dan kontras di setiap nozzle untuk kemudahan pemantauan.
-3. 🔔 **Advanced Sound Feedback**: Penambahan bunyi beep yang berbeda untuk setiap transisi status (Waiting to Charging vs Charging to Completed).
-4. 📊 **Export History**: Fitur untuk mengekspor riwayat antrian hari ini ke format CSV/Excel untuk pelaporan admin.
-
-## 🚀 Cara Menjalankan (Development)
-
-Aplikasi ini dirancang untuk dijalankan di jaringan lokal agar bisa diakses langsung via HP petugas:
-
-1. **Install Dependensi:**
-   ```bash
-   npm install
-   ```
-
-2. **Jalankan Dev Server:**
-   ```bash
-   npm run dev
-   ```
-
-3. **Akses Aplikasi:**
-   - **PC/Laptop**: [http://localhost:3000](http://localhost:3000)
-   - **Smartphone**: Gunakan IP Laptop Anda (misal: `http://192.168.1.15:3000`)
-
----
-*Developed by **Nadir Nahdi** with ❤️ for efficiency.*
-
+```bash
+npm install
+npm run dev
+```
